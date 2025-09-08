@@ -1,0 +1,37 @@
+{
+  "name": "hyvat-ja-huonot-uutiset-cdk",
+  "version": "0.1.0",
+  "bin": {
+    "cdk": "bin/cdk.js"
+  },
+  "scripts": {
+    "build": "tsc && cd frontend && npm install && npm run build",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy --all",
+    "destroy": "cdk destroy --force --all",
+    "lint": "eslint --ext .ts lib lambda",
+    "test": "jest --passWithNoTests"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.131",
+    "@types/node": "^20.11.0",
+    "@types/jest": "^29.5.12",
+    "aws-cdk": "^2.151.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.4.0",
+    "esbuild": "^0.21.0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.151.0",
+    "constructs": "^10.3.0",
+    "@aws-sdk/client-translate": "^3.614.0",
+    "@aws-sdk/client-comprehend": "^3.614.0",
+    "@aws-sdk/client-dynamodb": "^3.614.0",
+    "@aws-sdk/lib-dynamodb": "^3.614.0",
+    "fast-xml-parser": "^4.4.1"
+  }
+}
